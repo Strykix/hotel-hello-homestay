@@ -1,0 +1,212 @@
+{
+  "hotelName": "Hello Homestay",
+  "slug": "hello-homestay",
+  "template": "tropical",
+  "data": {
+    "name": "Hello Homestay",
+    "zone": "Ahangama",
+    "phone": "N/A",
+    "booking_url": "https://www.booking.com/Share-hw8p7I",
+    "booking_search": "https://www.booking.com/searchresults.html?ss=Hello+Homestay+Sri+Lanka",
+    "instagram": "",
+    "google_maps_url": "https://maps.google.com/?cid=8860517273932768510&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "rating": 5,
+    "reviews_count": 10,
+    "address": "116 Pelessa Road, Ahangama, Sri Lanka"
+  },
+  "options": {
+    "static": true,
+    "skipPhotos": false,
+    "deploy": false
+  },
+  "content": {
+    "siteSettings": {
+      "name": "Hello Homestay",
+      "tagline": "Your escape in Ahangama, Sri Lanka",
+      "contact": {
+        "phone": "N/A",
+        "whatsapp": "N/A",
+        "email": "info@hello-homestay.com",
+        "address": "116 Pelessa Road, Ahangama, Sri Lanka"
+      },
+      "booking": {
+        "url": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+        "buttonText": "Book Now"
+      },
+      "social": {
+        "instagram": "",
+        "googleMaps": "https://maps.google.com/?cid=8860517273932768510&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      },
+      "seo": {
+        "title": "Hello Homestay | Beachfront Hotel in Ahangama, Sri Lanka",
+        "description": "Experience paradise at Hello Homestay. Steps from the beach Ahangama, Sri Lanka. Perfect for surfers and beach lovers."
+      },
+      "mainImage": "/images/hotel/photo-01.jpg"
+    },
+    "homepage": {
+      "hero": {
+        "title": "Welcome to Hello Homestay",
+        "subtitle": "Your beachfront escape in Ahangama",
+        "ctaText": "Book Your Stay",
+        "ctaUrl": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+        "backgroundImage": "/images/hotel/photo-01.jpg"
+      },
+      "about": {
+        "title": "About Us",
+        "description": "Nestled along the beautiful coast of Ahangama, Hello Homestay offers an unforgettable experience in Sri Lanka's southern coast. Whether you're here for world-class surf breaks or simply to unwind by the ocean, we provide the perfect blend of comfort and authentic Sri Lankan hospitality.",
+        "image": "/images/hotel/photo-02.jpg"
+      },
+      "features": [
+        {
+          "title": "Beachfront Location",
+          "description": "Steps away from pristine sandy beaches",
+          "icon": "location"
+        },
+        {
+          "title": "Local Experience",
+          "description": "Immerse yourself in authentic Sri Lankan culture and cuisine",
+          "icon": "culture"
+        },
+        {
+          "title": "Surf Paradise",
+          "description": "Access to world-renowned surf breaks",
+          "icon": "surf"
+        }
+      ],
+      "gallery": {
+        "title": "Gallery",
+        "subtitle": "Discover our paradise",
+        "images": [
+          {
+            "src": "/images/hotel/photo-01.jpg",
+            "alt": "Hello Homestay - Photo 1",
+            "caption": "Hello Homestay"
+          },
+          {
+            "src": "/images/hotel/photo-02.jpg",
+            "alt": "Hello Homestay - Photo 2",
+            "caption": "Hello Homestay - Vue 2"
+          },
+          {
+            "src": "/images/hotel/photo-03.jpg",
+            "alt": "Hello Homestay - Photo 3",
+            "caption": "Hello Homestay - Vue 3"
+          },
+          {
+            "src": "/images/hotel/photo-04.jpg",
+            "alt": "Hello Homestay - Photo 4",
+            "caption": "Hello Homestay - Vue 4"
+          },
+          {
+            "src": "/images/hotel/photo-05.jpg",
+            "alt": "Hello Homestay - Photo 5",
+            "caption": "Hello Homestay - Vue 5"
+          },
+          {
+            "src": "/images/hotel/photo-06.jpg",
+            "alt": "Hello Homestay - Photo 6",
+            "caption": "Hello Homestay - Vue 6"
+          },
+          {
+            "src": "/images/hotel/photo-07.jpg",
+            "alt": "Hello Homestay - Photo 7",
+            "caption": "Hello Homestay - Vue 7"
+          },
+          {
+            "src": "/images/hotel/photo-08.jpg",
+            "alt": "Hello Homestay - Photo 8",
+            "caption": "Hello Homestay - Vue 8"
+          },
+          {
+            "src": "/images/hotel/photo-09.jpg",
+            "alt": "Hello Homestay - Photo 9",
+            "caption": "Hello Homestay - Vue 9"
+          },
+          {
+            "src": "/images/hotel/photo-10.jpg",
+            "alt": "Hello Homestay - Photo 10",
+            "caption": "Hello Homestay - Vue 10"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready for Paradise?",
+        "description": "Book your stay at Hello Homestay and discover the magic of Ahangama.",
+        "buttonText": "Check Availability",
+        "buttonUrl": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+        "backgroundImage": "/images/hotel/photo-10.jpg"
+      }
+    },
+    "footer": {
+      "copyright": "2026 Hello Homestay. All rights reserved.",
+      "address": "116 Pelessa Road, Ahangama, Sri Lanka",
+      "phone": "N/A"
+    },
+    "gallery": [
+      {
+        "src": "/images/hotel/photo-01.jpg",
+        "alt": "Hello Homestay - Photo 1",
+        "caption": "Hello Homestay"
+      },
+      {
+        "src": "/images/hotel/photo-02.jpg",
+        "alt": "Hello Homestay - Photo 2",
+        "caption": "Hello Homestay - Vue 2"
+      },
+      {
+        "src": "/images/hotel/photo-03.jpg",
+        "alt": "Hello Homestay - Photo 3",
+        "caption": "Hello Homestay - Vue 3"
+      },
+      {
+        "src": "/images/hotel/photo-04.jpg",
+        "alt": "Hello Homestay - Photo 4",
+        "caption": "Hello Homestay - Vue 4"
+      },
+      {
+        "src": "/images/hotel/photo-05.jpg",
+        "alt": "Hello Homestay - Photo 5",
+        "caption": "Hello Homestay - Vue 5"
+      },
+      {
+        "src": "/images/hotel/photo-06.jpg",
+        "alt": "Hello Homestay - Photo 6",
+        "caption": "Hello Homestay - Vue 6"
+      },
+      {
+        "src": "/images/hotel/photo-07.jpg",
+        "alt": "Hello Homestay - Photo 7",
+        "caption": "Hello Homestay - Vue 7"
+      },
+      {
+        "src": "/images/hotel/photo-08.jpg",
+        "alt": "Hello Homestay - Photo 8",
+        "caption": "Hello Homestay - Vue 8"
+      },
+      {
+        "src": "/images/hotel/photo-09.jpg",
+        "alt": "Hello Homestay - Photo 9",
+        "caption": "Hello Homestay - Vue 9"
+      },
+      {
+        "src": "/images/hotel/photo-10.jpg",
+        "alt": "Hello Homestay - Photo 10",
+        "caption": "Hello Homestay - Vue 10"
+      }
+    ]
+  },
+  "bookingUrl": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+  "photos": [
+    "photo-01.jpg",
+    "photo-02.jpg",
+    "photo-03.jpg",
+    "photo-04.jpg",
+    "photo-05.jpg",
+    "photo-06.jpg",
+    "photo-07.jpg",
+    "photo-08.jpg",
+    "photo-09.jpg",
+    "photo-10.jpg"
+  ],
+  "generatedAt": "2026-01-06T23:44:01.430Z"
+}

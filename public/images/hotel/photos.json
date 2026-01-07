@@ -1,0 +1,76 @@
+{
+  "hotel_name": "Hello Homestay",
+  "city": "Ahangama",
+  "photos": [
+    {
+      "filename": "photo-01.jpg",
+      "path": "/images/hotel/photo-01.jpg",
+      "index": 0,
+      "size_kb": 316
+    },
+    {
+      "filename": "photo-02.jpg",
+      "path": "/images/hotel/photo-02.jpg",
+      "index": 1,
+      "size_kb": 137
+    },
+    {
+      "filename": "photo-03.jpg",
+      "path": "/images/hotel/photo-03.jpg",
+      "index": 2,
+      "size_kb": 1347
+    },
+    {
+      "filename": "photo-04.jpg",
+      "path": "/images/hotel/photo-04.jpg",
+      "index": 3,
+      "size_kb": 150
+    },
+    {
+      "filename": "photo-05.jpg",
+      "path": "/images/hotel/photo-05.jpg",
+      "index": 4,
+      "size_kb": 616
+    },
+    {
+      "filename": "photo-06.jpg",
+      "path": "/images/hotel/photo-06.jpg",
+      "index": 5,
+      "size_kb": 683
+    },
+    {
+      "filename": "photo-07.jpg",
+      "path": "/images/hotel/photo-07.jpg",
+      "index": 6,
+      "size_kb": 146
+    },
+    {
+      "filename": "photo-08.jpg",
+      "path": "/images/hotel/photo-08.jpg",
+      "index": 7,
+      "size_kb": 741
+    },
+    {
+      "filename": "photo-09.jpg",
+      "path": "/images/hotel/photo-09.jpg",
+      "index": 8,
+      "size_kb": 947
+    },
+    {
+      "filename": "photo-10.jpg",
+      "path": "/images/hotel/photo-10.jpg",
+      "index": 9,
+      "size_kb": 423
+    }
+  ],
+  "place_info": {
+    "name": "Hello Homestay",
+    "address": "116 Pelessa Road, Ahangama, Sri Lanka",
+    "rating": 5,
+    "reviews_count": 10,
+    "phone": null,
+    "website": "https://www.booking.com/Share-hw8p7I",
+    "place_id": "ChIJL493cQBt4ToR_qT5_oPh9no"
+  },
+  "error": null
+}
